@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "c-parser"
+name = "basalt-plugin-parser-c"
 version = "0.1.0"
 dependencies = [
  "tree-sitter",
